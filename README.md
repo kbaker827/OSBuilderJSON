@@ -1,7 +1,4 @@
 # Updates
-
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 Microsoft Servicing Stacks, Cumulative Updates, and Adobe Security Updates
 
 These files are used by OSBuilder
